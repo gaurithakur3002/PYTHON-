@@ -1,0 +1,38 @@
+#identity operators
+x=["apple","banana"]
+y=["apple","banana"]
+z=x
+print(x is y)
+print(x==z)
+print(id(y))#where it is stored
+print(x is not y)
+
+#membership operators
+x=["gauri","krishika"]
+print("vani" in x)
+print("vani" not in x)
+
+
+#bitwise operators: used to compare binary numbers
+x=0b1010
+y=0b0010
+c=x&y
+print(bin(c))
+d=x|y
+print(d)
+print(bin(d))
+e=x^y
+print(e)
+print(bin(e))
+f=~y
+print(f)
+print(bin(f))
+
+#lists
+x=["shoes","clothes","phones","watch"]
+print(
+    x)#it will be give list as a output
+y=sorted(x)
+print(y)
+
+

@@ -1,0 +1,28 @@
+# loops in python 
+n=int(input("enter a number:"))
+for i in range(n):
+    print(""* (n-i-1)+ "*" *(2*i+1))
+#triangle ka code isse diamond and all bhi banta h 
+n=int(input("enter a number:"))
+for i in range(n):
+    print(""*(n-i-1)+"*"+(""*(2*i-1)if 1>0 else""))
+#new code
+n=int(input("enter number: "))
+for i in range(n):
+  print(" "*(n-i-1)+ "*"+(" "*(2*i-1)if i>0 else " ")+"*")
+for i in range(n-1,0,-1):
+  print(" "*(n-i-1)+ "*"+(" "*(2*i-1)if i>0 else " ")+"*")
+#while loop
+i=1
+while(i<10):
+   print("*"*i)
+   i+=1
+i=0
+while(i<10):
+   print("*"*i)
+   i+=1
+i=1
+while(i<10):
+   print("*"*i)
+   i+=1
+#make a right angle triangle with space starting mein 
